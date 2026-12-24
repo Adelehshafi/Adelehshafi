@@ -17,8 +17,11 @@ These are interactive architecture demos that run in your browser on sample data
 | **Villa Booking Demo** | Travel and reservations | [Live demo](https://adelehshafi.github.io/villa-booking-demo/) | Gregorian and Jalali reservations, server-confirmed pricing, and a live `409 Conflict` drill backed by a concurrency test | EN / FA |
 | **Music Platform Demo** | Media and streaming | [Live demo](https://adelehshafi.github.io/music-platform-demo/) | Player that keeps running between pages, Guest, Free, and Pro access, and filters with shareable addresses | EN / FA |
 | **Meridian Wholesale** | B2B partner portal | [Live demo](https://adelehshafi.github.io/meridian-wholesale/) | Spreadsheet-style ordering, volume prices, buyer approvals, and freight terms | EN / FA |
+| **FleetFlow** | Logistics and dispatch | [Live demo](https://adelehshafi.github.io/fleet-dispatch-demo/) | Courier assignment on real street routes, live tracking, and `409` when two managers assign one order | EN / FA |
+| **Farshid** | Local business guide | [Live demo](https://adelehshafi.github.io/farshid/) | Map search, reviews, bookings, and separate owner and admin areas | EN / FA |
+| **Ninikolah** | Online store | [Live demo](https://adelehshafi.github.io/ninikolah/) | 3D product you can recolor, with sizing by age or head measurement | EN / FA |
 
-The OmniSync and Villa Booking repositories also include a Laravel back end with tests. AdMetrics includes a tested Python reference for its server-side parts.
+The OmniSync and Villa Booking repositories also include a Laravel back end with tests, and FleetFlow includes a tested Node.js server. AdMetrics includes a tested Python reference for its server-side parts.
 
 ## How I approach engineering
 
@@ -31,8 +34,8 @@ The OmniSync and Villa Booking repositories also include a Laravel back end with
 
 | Area | What I work with |
 | --- | --- |
-| Frontend and UX | React, Next.js, TypeScript, JavaScript, Tailwind CSS, interactive SVG, RTL and LTR design |
-| Backend and data patterns | Laravel, REST APIs, Python, Redis, queues, idempotency, row locks, integer money |
+| Frontend and UX | React, Next.js, TypeScript, JavaScript, Tailwind CSS, MapLibre, interactive SVG, RTL and LTR design |
+| Backend and data patterns | Laravel, Node.js, WebSocket, REST APIs, Python, Redis, queues, idempotency, row locks, integer money |
 | Reliability and testing | PHPUnit, pytest, Playwright, concurrency tests, retry and rate-limit handling |
 | Integrations | Signed webhooks, accounting and marketplace connectors, CSV and JSON export, calendar files, print and PDF |
 
@@ -55,7 +58,7 @@ For a useful first reply, send me:
 
 دموهای بالا در مرورگر و با دادهٔ نمونه اجرا می‌شوند و به پرداخت، حسابداری یا سامانهٔ درمانی واقعی وصل نیستند. همه نسخهٔ فارسی و راست‌به‌چپ دارند.
 
-مخزن‌های OmniSync و رزرو ویلا کد سرور Laravel و آزمون‌هایش را هم دارند.
+مخزن‌های OmniSync، رزرو ویلا و FleetFlow کد سرور و آزمون‌هایش را هم دارند.
 
 برای شروع همکاری، هدف پروژه، زمان مورد نظر و لینک سایت یا کد فعلی را بفرستید.
 

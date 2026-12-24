@@ -1,6 +1,6 @@
 # Full-stack web systems for booking, commerce, and operations
 
-I build booking engines, commerce and ERP sync flows, and operations dashboards for founders, agencies, and teams whose software has to stay correct when two people click at once or the connection drops. I work in English and Persian.
+I am Mohammad Rahimi, a full-stack developer, website designer, and SEO specialist. I build booking engines, commerce and ERP sync flows, and operations dashboards for founders, agencies, and teams whose software has to stay correct when two people click at once or the connection drops. I work in English and Persian.
 
 **Portfolio:** [adelehshafi.github.io](https://adelehshafi.github.io/) · **Email:** [shafi.rahimi1367@gmail.com](mailto:shafi.rahimi1367@gmail.com)
 
@@ -24,7 +24,7 @@ Each demo runs in your browser on sample data, opens in English, and switches to
 
 Villa Booking and OmniSync include a Laravel back end with tests, and FleetFlow includes a tested Node.js server. AdMetrics includes a tested Python reference for its server-side parts. The live pages simulate the server in the browser. Two smaller storefront and directory demos: [Farshid](https://adelehshafi.github.io/farshid/) and [Ninikolah](https://adelehshafi.github.io/ninikolah/).
 
-**Website design proposals:** [Global Vision](https://adelehshafi.github.io/global-vision-preview/), a property agency homepage designed and built by Mohammad Rahimi, and [Chargerchi](https://adelehshafi.github.io/chargerchi-redesign/), an EV charger store redesign. Both are proposals, not official company websites.
+**Website design proposals:** [Global Vision](https://adelehshafi.github.io/global-vision-preview/), a property agency homepage, and [Chargerchi](https://adelehshafi.github.io/chargerchi-redesign/), an EV charger store redesign. Both are proposals, not official company websites.
 
 ## Engineering standards
 
@@ -62,7 +62,7 @@ For a useful first reply, send me:
 
 <div dir="rtl">
 
-سامانهٔ رزرو، فروش B2B و هماهنگی با ERP، داشبورد عملیاتی و رابط دوزبانهٔ فارسی و انگلیسی می‌سازم.
+محمد رحیمی هستم؛ برنامه‌نویس، طراح سایت و متخصص سئو. سامانهٔ رزرو، فروش B2B و هماهنگی با ERP، داشبورد عملیاتی و رابط دوزبانهٔ فارسی و انگلیسی می‌سازم.
 
 دموهای بالا در مرورگر و با دادهٔ نمونه اجرا می‌شوند و به پرداخت، حسابداری یا سامانهٔ درمانی واقعی وصل نیستند. همه نسخهٔ فارسی و راست‌به‌چپ دارند.
 

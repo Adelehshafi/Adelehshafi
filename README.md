@@ -24,6 +24,8 @@ Each demo runs in your browser on sample data, opens in English, and switches to
 
 Villa Booking and OmniSync include a Laravel back end with tests, and FleetFlow includes a tested Node.js server. AdMetrics includes a tested Python reference for its server-side parts. The live pages simulate the server in the browser. Two smaller storefront and directory demos: [Farshid](https://adelehshafi.github.io/farshid/) and [Ninikolah](https://adelehshafi.github.io/ninikolah/).
 
+**Website design proposals:** [Global Vision](https://adelehshafi.github.io/global-vision-preview/), a property agency homepage designed and built by Mohammad Rahimi, and [Chargerchi](https://adelehshafi.github.io/chargerchi-redesign/), an EV charger store redesign. Both are proposals, not official company websites.
+
 ## Engineering standards
 
 - **Failure comes first.** Repeated requests, two people wanting the same slot, and lost connections are designed for, with idempotency keys, locks, and clear `409`, `422`, and `429` answers.
@@ -45,11 +47,9 @@ Villa Booking and OmniSync include a Laravel back end with tests, and FleetFlow 
 
 ## Working together
 
+I am based in Mashhad, Iran, and available for freelance projects.
+
 - **Email:** [shafi.rahimi1367@gmail.com](mailto:shafi.rahimi1367@gmail.com)
-<!-- To add profiles, replace the addresses and move these lines out of the comment:
-- **LinkedIn:** [LINKEDIN_URL]
-- **Upwork:** [UPWORK_URL]
--->
 
 For a useful first reply, send me:
 

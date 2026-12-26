@@ -10,6 +10,7 @@ Each demo runs in your browser on sample data, opens in English, and switches to
 
 | System | Business problem | Architecture and safety patterns | Built with | Links |
 | --- | --- | --- | --- | --- |
+| **CadenceLearn** | Online schools need booking, live classes, and SMS that work together | Row locks, signed BigBlueButton links, append-only wallet, SMS retries, 58 tests on SQLite and MySQL | Laravel 12 | [Demo](https://adelehshafi.github.io/cadencelearn/) · [Source](https://github.com/Adelehshafi/cadencelearn) |
 | **Villa Booking** | Two guests must never book the same nights | Row lock and unique rule, idempotency keys, `409` conflict drill, server-confirmed prices | Laravel, Next.js | [Demo](https://adelehshafi.github.io/villa-booking-demo/) · [Source](https://github.com/Adelehshafi/villa-booking-demo) |
 | **OmniSync Pro** | A shop, its website, and its accounting software disagree about stock | Repeat-safe signed events, offline queue, price-change approval, integer money | Laravel, React | [Demo](https://adelehshafi.github.io/ecommerce-erp-sync-demo/) · [Source](https://github.com/Adelehshafi/ecommerce-erp-sync-demo) |
 | **FleetFlow** | Dispatchers need the right courier, not the closest one | Real street routing, WebSocket tracking, versioned orders with `409` | Node.js, React | [Demo](https://adelehshafi.github.io/fleet-dispatch-demo/) · [Source](https://github.com/Adelehshafi/fleet-dispatch-demo) |
@@ -22,7 +23,7 @@ Each demo runs in your browser on sample data, opens in English, and switches to
 | **Music Platform** | Music should not stop when people browse | Persistent player, shareable filters, Guest, Free, and Pro access | Browser demo | [Demo](https://adelehshafi.github.io/music-platform-demo/) · [Source](https://github.com/Adelehshafi/music-platform-demo) |
 | **ScopeLedger** | Freelance quotes miss hidden work | Rule-based brief analysis and pricing in USD and toman. Data stays in your browser | Browser tool | [Demo](https://adelehshafi.github.io/scopeledger/) · [Source](https://github.com/Adelehshafi/scopeledger) |
 
-Villa Booking and OmniSync include a Laravel back end with tests, and FleetFlow includes a tested Node.js server. AdMetrics includes a tested Python reference for its server-side parts. The live pages simulate the server in the browser. Two smaller storefront and directory demos: [Farshid](https://adelehshafi.github.io/farshid/) and [Ninikolah](https://adelehshafi.github.io/ninikolah/).
+CadenceLearn, Villa Booking, and OmniSync include a Laravel back end with tests, and FleetFlow includes a tested Node.js server. AdMetrics includes a tested Python reference for its server-side parts. The live pages simulate the server in the browser. Two smaller storefront and directory demos: [Farshid](https://adelehshafi.github.io/farshid/) and [Ninikolah](https://adelehshafi.github.io/ninikolah/).
 
 **Website design proposals:** [Global Vision](https://adelehshafi.github.io/global-vision-preview/), a property agency homepage, and [Chargerchi](https://adelehshafi.github.io/chargerchi-redesign/), an EV charger store redesign. Both are proposals, not official company websites.
 
